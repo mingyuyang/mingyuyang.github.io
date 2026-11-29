@@ -124,6 +124,8 @@ services:
                 <select class="form-select" id="yearFilter" aria-label="">
                   <option value="">Filter by academic year</option>
 
+                  <option value="26-27">26-27</option>
+
                   <option value="25-26">25-26</option>
 
                   <option value="24-25">24-25</option>
@@ -143,7 +145,25 @@ services:
         
         <div class="job-list mb-10">
 
+<div class="job-item card border-0 bg-transparent mb-4" data-year="26-27">
+  <div class="card-body p-2">
 
+    <div class="row justify-content-center">   
+      <div class="col-11 col-lg-11">           
+        <div class="row g-4 align-items-center">
+          <div class="col-2 text-body d-flex align-items-center">
+            <strong>Oct 2026</strong>
+          </div>
+          <div class="col-10 text-body d-flex align-items-center">
+            I gave my first invited research seminar in the Department of Botany at the University of British Columbia.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
 
 <div class="job-item card border-0 bg-transparent mb-4" data-year="25-26">
   <div class="card-body p-2">
@@ -175,7 +195,7 @@ services:
             <strong>Apr 2026</strong>
           </div>
           <div class="col-10 text-body d-flex align-items-center">
-            Our paper on biology students’ chemical reasoning about ATP was published in the Journal of Microbiology & Biology Education.
+            Our paper on biology students’ reasoning about ATP and bonding was published in the Journal of Microbiology & Biology Education.
           </div>
         </div>
 
@@ -337,7 +357,7 @@ services:
             <strong>Nov 2024</strong>
           </div>
           <div class="col-10 text-body d-flex align-items-center">
-           I started my faculty position as an Assistant Teaching Professor at UC San Diego.
+           I started my faculty position as a tenure-track Assistant Teaching Professor at UC San Diego.
           </div>
         </div>
 
