@@ -225,6 +225,8 @@ scroll_top_btn:
                 <select class="form-select" id="yearFilter" aria-label="">
                   <option value="">Academic Year</option>
                   
+                  <option value="26-27">26-27</option>
+
                   <option value="25-26">25-26</option>
 
                   <option value="24-25">24-25</option>
@@ -252,6 +254,8 @@ scroll_top_btn:
 
                   <option value="Mosaic">Mosaic</option>
 
+                  <option value="Peterson Hall">Peterson Hall</option>
+
                   <option value="Solis Hall">Solis Hall</option>
                   
                   <option value="TATA">TATA</option>
@@ -266,6 +270,56 @@ scroll_top_btn:
         
         <div class="job-list mb-10">
 
+        <a class="job-item card mb-2 lift" 
+          data-course="BIPN 100" 
+          data-year = "26-27" 
+          data-building = "Peterson Hall">
+            <div class="card-body p-2">
+             <span class="row justify-content-between g-2">
+               <span class="col-1 col-md-1 mb-2 mb-md-0 text-body">
+                  <span class="avatar bg-blue text-white w-11 h-11 me-2 course-tag">BIPN 100</span>
+                  </span>
+                <span class="col-2 col-md-5 text-body d-flex align-items-center">
+                  Human Physiology I
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  <i class="uil uil-clock me-1"></i> Fall 2026
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  <i class="uil uil-location-arrow me-1"></i> Peterson 110
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  295 students
+                </span>
+              </span>
+            </div>
+          </a> 
+
+
+        <a class="job-item card mb-2 lift" 
+          data-course="BIPN 103" 
+          data-year = "26-27" 
+          data-building = "TATA">
+            <div class="card-body p-2">
+             <span class="row justify-content-between g-2">
+               <span class="col-1 col-md-1 mb-2 mb-md-0 text-body">
+                  <span class="avatar bg-red text-white w-11 h-11 me-2 course-tag">BIPN 103</span>
+                  </span>
+                <span class="col-2 col-md-5 text-body d-flex align-items-center">
+                  Human Anatomy w/ Lab
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  <i class="uil uil-clock me-1"></i> Fall 2026
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  <i class="uil uil-location-arrow me-1"></i> TATA 2501
+                </span>
+                <span class="col-2 col-md-2 text-body d-flex align-items-center">
+                  45 students
+                </span>
+              </span>
+            </div>
+          </a> 
 
         <a class="job-item card mb-2 lift" 
           data-course="BIPN 100" 
