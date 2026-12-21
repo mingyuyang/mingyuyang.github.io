@@ -270,6 +270,8 @@ scroll_top_btn:
         
         <div class="job-list mb-10">
 
+
+
         <a class="job-item card mb-2 lift" 
           data-course="BIPN 100" 
           data-year = "26-27" 
@@ -371,7 +373,7 @@ scroll_top_btn:
             </div>
           </a>
 
-        <a class="job-item card mb-2 lift" 
+        <a href="/blog/bipn-103-sp26-course-retrospective/" class="job-item card mb-2 lift" 
           data-course="BIPN 103" 
           data-year = "25-26" 
           data-building = "TATA">

@@ -175,7 +175,7 @@ services:
             <strong>Jun 2026</strong>
           </div>
           <div class="col-10 text-body d-flex align-items-center">
-            I received the Outstanding Faculty Award from both Eleanor Rooosevelt College and Marshall College. I feel incredibly grateful to have been nominated by this year's graduating seniors! 
+            I received the Outstanding Teaching Award from both Eleanor Rooosevelt College and Thurgood Marshall College. I feel incredibly grateful to have been nominated by this year's graduating seniors! 
           </div>
         </div>
 
