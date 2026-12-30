@@ -177,7 +177,7 @@ scroll_top_btn:
         </div>
         <div>
           <h3>BGGN 277 Advanced Human Pathophysiology w/ Lab</h3>
-          <p class="mb-2"><i>(Starting Spring 2027)</i> Third course in a year-long sequence for master’s students. Integrates advanced human anatomy and physiology with pathophysiological mechanisms of disease. Emphasis on respiratory, renal, and gastrointestinal systems, and multisystem processes and disorders.</p>
+          <p class="mb-2"><i>(Starting Spring 2027)</i> Third course in a year-long sequence for master’s students. Integrates advanced human anatomy and physiology with pathophysiological mechanisms of disease.</p>
         </div>
       </div>
     </div>
