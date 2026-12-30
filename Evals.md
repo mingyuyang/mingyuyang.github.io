@@ -149,7 +149,7 @@ scroll_top_btn:
     <col style="width: 12%;">
     <col style="width: 12%;">
     <col style="width: 12%;">
-    <col style="width: 13%;">
+    <col style="width: 14%;">
   </colgroup>
   <thead>
     <tr>
