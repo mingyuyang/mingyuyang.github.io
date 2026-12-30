@@ -49,27 +49,29 @@ scroll_top_btn:
   }
 }
 
+@media (min-width: 994px) {
+  .table th:nth-child(4),
+  .table td:nth-child(4s) {
+    text-align: center;
+  }
+  .table th:nth-child(5),
+  .table td:nth-child(5) {
+    text-align: right;
+  }
+  .table th:nth-child(6),
+  .table td:nth-child(6) {
+    text-align: center;
+  }
+  .table th:nth-child(7),
+  .table td:nth-child(7) {
+    text-align: center;
+  }
+  .table th:nth-child(8),
+  .table td:nth-child(8) {
+    text-align: center;
+  }
+}
 /* Right-align the Responses column at all screen sizes */
-.table th:nth-child(4),
-.table td:nth-child(4s) {
-  text-align: center;
-}
-.table th:nth-child(5),
-.table td:nth-child(5) {
-  text-align: right;
-}
-.table th:nth-child(6),
-.table td:nth-child(6) {
-  text-align: center;
-}
-.table th:nth-child(7),
-.table td:nth-child(7) {
-  text-align: center;
-}
-.table th:nth-child(8),
-.table td:nth-child(8) {
-  text-align: center;
-}
 
 </style>
 
@@ -140,8 +142,8 @@ scroll_top_btn:
       
 <table class="table table-striped" style="text-align: left; table-layout: fixed;">
   <colgroup>
-    <col style="width: 7%;">
-    <col style="width: 9%;">
+    <col style="width: 11%;">
+    <col style="width: 10%;">
     <col style="width: 22%;">
     <col style="width: 10%;">
     <col style="width: 12%;">
@@ -163,7 +165,7 @@ scroll_top_btn:
   </thead>
   <tbody>
     <tr>
-      <td>Fall 2026</td>
+      <td>Fall<br> 2026</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>295</td>
@@ -173,7 +175,7 @@ scroll_top_btn:
       <td>4.82</td>
     </tr>
     <tr>
-      <td>Fall 2026</td>
+      <td>Fall<br> 2026</td>
       <td>BIPN 103</td>
       <td>Human Anatomy w/ Lab</td>
       <td>45</td>
@@ -183,7 +185,7 @@ scroll_top_btn:
       <td>4.96</td>
     </tr>
     <tr>
-      <td>Summer 2026</td>
+      <td>Summer<br> 2026</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>76</td>
@@ -193,7 +195,7 @@ scroll_top_btn:
       <td>4.82</td>
     </tr>
     <tr>
-      <td>Spring 2026</td>
+      <td>Spring<br> 2026</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>236</td>
@@ -203,7 +205,7 @@ scroll_top_btn:
       <td>4.79</td>
     </tr>
     <tr>
-      <td>Spring 2026</td>
+      <td>Spring<br> 2026</td>
       <td>BIPN 103</td>
       <td>Human Anatomy w/ Lab</td>
       <td>47</td>
@@ -213,7 +215,7 @@ scroll_top_btn:
       <td>4.92</td>
     </tr>
     <tr>
-      <td>Winter 2026</td>
+      <td>Winter<br> 2026</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>245</td>
@@ -223,7 +225,7 @@ scroll_top_btn:
       <td>4.80</td>
     </tr>
     <tr>
-      <td>Winter 2026</td>
+      <td>Winter<br> 2026</td>
       <td>BILD 005</td>
       <td>Data Analysis & Design for Biologists</td>
       <td>344</td>
@@ -233,7 +235,7 @@ scroll_top_btn:
       <td>4.83</td>
     </tr>
     <tr>
-      <td>Fall 2025</td>
+      <td>Fall<br> 2025</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>213</td>
@@ -243,7 +245,7 @@ scroll_top_btn:
       <td>4.82</td>
     </tr>
     <tr>
-      <td>Fall 2025</td>
+      <td>Fall<br> 2025</td>
       <td>BIPN 103</td>
       <td>Human Anatomy w/ Lab</td>
       <td>48</td>
@@ -253,7 +255,7 @@ scroll_top_btn:
       <td>4.93</td>
     </tr>
     <tr>
-      <td>Summer 2025</td>
+      <td>Summer<br>2025</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>89</td>
@@ -263,7 +265,7 @@ scroll_top_btn:
       <td>4.79</td>
     </tr>
     <tr>
-      <td>Spring 2025</td>
+      <td>Spring<br> 2025</td>
       <td>BILD 005</td>
       <td>Data Analysis & Design for Biologists</td>
       <td>183</td>
@@ -273,7 +275,7 @@ scroll_top_btn:
       <td>4.87</td>
     </tr>
     <tr>
-      <td>Spring 2025</td>
+      <td>Spring<br> 2025</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>142</td>
@@ -283,7 +285,7 @@ scroll_top_btn:
       <td>4.75</td>
     </tr>
     <tr>
-      <td>Winter 2025</td>
+      <td>Winter<br> 2025</td>
       <td>BIPN 100</td>
       <td>Human Physiology I</td>
       <td>130</td>

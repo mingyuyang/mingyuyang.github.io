@@ -195,11 +195,10 @@ scroll_top_btn:
   <div class="container py-0 py-md-0">
     <div class="row text-center">
       <div class="col-xl-10 mx-auto">
-       <h2 class="fs-15 text-uppercase text-muted mb-3">Click on a course for my end-of-quarter reflections</h2>
+       <h2 class="fs-15 text-uppercase text-muted mb-3">Click on a course below for my end-of-quarter reflections</h2>
        <h2 class="fs-15 text-uppercase text-muted mb-3">
         <a href="/evals"
-           style="color: inherit; text-decoration: none;">>
-          Click here for a numeric summary of my teaching evaluations
+           style="color: inherit; text-decoration: none;">Click here for a numeric summary of my teaching evaluations
         </a>
       </h2>
 
