@@ -1,12 +1,12 @@
 {% if include.topInfo %}
-<header class="wrapper {{ include.wrapperClass | default: 'bg-light' }}">
+<header class="wrapper {{ include.wrapperClass | default: 'bg-dark' }}">
 {% include components/navbar/partials/navbar-info-top.html %}
 {% endif %}
 {% if include.topAlert %}
-<header class="wrapper {{ include.wrapperClass | default: 'bg-light' }}">
+<header class="wrapper {{ include.wrapperClass | default: 'bg-dark' }}">
 {% include components/navbar/partials/navbar-alert-top.html %}
 {% endif %}
-<nav class="navbar navbar-expand-lg {{ include.classList | default: 'navbar-light navbar-bg-light' }}">
+<nav class="navbar navbar-expand-lg py-4 py-md-3 py-lg-2 {{ include.classList | default: 'navbar-light navbar-bg-dark' }}">
   {% if include.fancy %}
   <div class="container">
     <div class="navbar-collapse-wrapper bg-white d-flex flex-row flex-nowrap w-100 justify-content-between align-items-center">
@@ -15,13 +15,13 @@
   {% else %}
     <div class="container flex-lg-row flex-nowrap align-items-center">
   {% endif %}
-    <div class="navbar-brand w-100">
+    {% comment %}<div class="navbar-brand w-100">
       <a href="{{ '/' | relative_url }}">
         <span class="navbar-text" style="font-weight: 700; font-size: 25px;">
           {{ site.data.theme.site_name | default: 'My Site Name' }}
         </span>
       </a>
-    </div>
+    </div>{% endcomment %}
     <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
       <!-- DEBUG START -->
       <div class="offcanvas-header d-lg-none">
@@ -171,3 +171,4 @@
 {% if include.otherSearch %}
   {% include components/navbar/partials/offcanvas-search.html %}
 {% endif %}
+

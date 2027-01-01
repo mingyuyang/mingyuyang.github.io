@@ -656,11 +656,13 @@ building.addEventListener('change', filterItems);
 </script>
 
 </div>
-{% include components/footer/footer.html 
-  style="minimal"
-  bg_color="bg-navy"
-  text_color="text-inverse" 
-  cta=false
-  newsletter=false
-  container_padding="pt-10 pb-10"
-%}
+<div class="d-none d-md-block">
+  {% include components/footer/footer.html 
+    style="minimal"
+    bg_color="bg-navy"
+    text_color="text-inverse" 
+    cta=false
+    newsletter=false
+    container_padding="pt-10 pb-10"
+  %}
+</div>
