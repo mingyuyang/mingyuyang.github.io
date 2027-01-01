@@ -21,6 +21,12 @@ scroll_top_btn:
     font-size: 85% !important;
   }
 
+@media (max-width: 768px) {
+  .table {
+    font-size: 10px;
+  }
+}
+
   #hero-img {
     max-height: 270px !important;
   }
@@ -131,19 +137,16 @@ scroll_top_btn:
   </div>
 </section>
 
-<br>
-<br>
-
 <section class="wrapper bg-light">
-  <div class="container py-0 py-md-0">
+  <div class="container pt-0 pb-0">
     <div class="row text-center">
       <div class="col-12">
 
       
 <table class="table table-striped" style="text-align: left; table-layout: fixed;">
   <colgroup>
+    <col style="width: 13%;">
     <col style="width: 11%;">
-    <col style="width: 10%;">
     <col style="width: 22%;">
     <col style="width: 10%;">
     <col style="width: 12%;">
