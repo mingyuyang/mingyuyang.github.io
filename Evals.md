@@ -10,22 +10,15 @@ scroll_top_btn:
 ---
 <style>
 
-/* ✅ Default (applies everywhere unless overridden) */
-.course-tag {
-  font-size: 11px !important;
-}
-
-/* ✅ Mobile overrides */
+/* Phones */
 @media (max-width: 768px) {
   html {
     font-size: 85% !important;
   }
 
-@media (max-width: 768px) {
   .table {
     font-size: 10px;
   }
-}
 
   #hero-img {
     max-height: 270px !important;
@@ -44,6 +37,19 @@ scroll_top_btn:
   }
 }
 
+/* Tablets / iPads */
+@media (min-width: 769px) and (max-width: 1100px) {
+  .table {
+    font-size: 17px;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.4rem;
+  }
+}
+
+/* Phones and tablets: vertical table headers */
 @media (max-width: 993px) {
   .table thead th {
     writing-mode: vertical-rl;
@@ -55,29 +61,27 @@ scroll_top_btn:
   }
 }
 
+/* Desktop: column alignment */
 @media (min-width: 994px) {
   .table th:nth-child(4),
-  .table td:nth-child(4s) {
+  .table td:nth-child(4) {
     text-align: center;
   }
+
   .table th:nth-child(5),
   .table td:nth-child(5) {
     text-align: right;
   }
+
   .table th:nth-child(6),
-  .table td:nth-child(6) {
-    text-align: center;
-  }
+  .table td:nth-child(6),
   .table th:nth-child(7),
-  .table td:nth-child(7) {
-    text-align: center;
-  }
+  .table td:nth-child(7),
   .table th:nth-child(8),
   .table td:nth-child(8) {
     text-align: center;
   }
 }
-/* Right-align the Responses column at all screen sizes */
 
 </style>
 
@@ -105,6 +109,7 @@ scroll_top_btn:
       <h3 class="display-4 mb-7 px-xl-7">Student Evaluations of Teaching</h3>
       </div>
     </div>
+    
 
 <section class="wrapper bg-light">
   <div class="container py-0 py-md-0 text-center">
@@ -136,6 +141,8 @@ scroll_top_btn:
     </div>
   </div>
 </section>
+
+<br>
 
 <section class="wrapper bg-light">
   <div class="container pt-0 pb-0">

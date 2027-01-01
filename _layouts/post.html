@@ -7,6 +7,17 @@ layout: default
     font-size: 85% !important;
   }
 }
+
+.post-content-responsive {
+  line-height: 1.7;
+  padding: 3rem;
+}
+
+@media (max-width: 768px) {
+  .post-content-responsive {
+    padding: 1rem;
+  }
+}
 </style>
 
 <div class="content-wrapper">
@@ -58,7 +69,7 @@ layout: default
               <div class="card-body pt- pb-3">
                 <div class="classic-view">
                   <article class="post">
-                    <div class="post-content mb-5" style="line-height: 1.7; padding: 3rem;">
+                    <div class="post-content mb-5 post-content-responsive">
                       {{ content }}
                     </div>
                     <div class="post-footer-meta border-top mt-5">

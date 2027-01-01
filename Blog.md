@@ -27,13 +27,3 @@ pagination:
 %}
 </header>
 
-
-
-{% include components/footer/footer.html 
-  style="minimal"
-  bg_color="bg-navy"
-  text_color="text-inverse" 
-  cta=false
-  newsletter=false
-  container_padding="pt-10 pb-10"
-%}

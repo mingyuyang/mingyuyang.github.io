@@ -43,7 +43,7 @@ services:
 <style>
 @media (max-width: 768px) {
   html {
-    font-size: 85% !important;
+    font-size: 80% !important;
   }
 }
 </style>
